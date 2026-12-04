@@ -1,3 +1,3 @@
 this is page for car showroom
-Cpo-author
+Co-author
 Sarvesh sampath
